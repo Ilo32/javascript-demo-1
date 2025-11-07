@@ -1,0 +1,23 @@
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.rowbox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    border: 1px solid black;
+    padding: 4rem;
+}
+
+.colbox {
+    background-color: lightpink;
+    width: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 1rem;
+}
