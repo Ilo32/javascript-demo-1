@@ -44,8 +44,8 @@ for (let i = 1; i <= 3; i++) {
         itemelement.style.display = 'flex';
         itemelement.style.alignItems = 'center';
 
-        const justifyMap = {1: 'flex-start', 2: 'center', 3: 'flex-end'};
-        itemelement.style.justifyContent = justifyMap[i] || 'center';
+        const justifymap = {1: 'flex-start', 2: 'center', 3: 'flex-end'};
+        itemelement.style.justifyContent = justifymap[i] || 'center';
 
         paragraph.textContent = item;
         paragraph.style.margin = '0';
